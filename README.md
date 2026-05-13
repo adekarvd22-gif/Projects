@@ -118,13 +118,6 @@ python upload_to_s3.py        # Upload results to S3
 6. DistanceFromHome
 7. WorkLifeBalance
 
-## Interview Talking Points
-
-- **"How did you build this?"** → End-to-end pipeline: ingestion → preprocessing → training → prediction → S3 upload, all orchestrated by a single `pipeline.py` runner
-- **"Why these models?"** → Compared Logistic Regression (baseline), Random Forest, and Gradient Boosting; selected best by ROC-AUC on held-out test set
-- **"How is it production-ready?"** → Logging, error handling, config-driven (no hardcoded paths), modular steps, unit tests, model serialization with joblib
-- **"How does AWS S3 fit in?"** → Outputs (predictions, reports, model performance) are automatically uploaded to S3 for downstream consumption by BI tools like Power BI
-
 ## Author
 
 Vidya Suresh Adekar
